@@ -5,7 +5,8 @@
 - Chapter 2: Types, Operators
 - Chapter 3: Control Flow
 - Chapter 4: Functions
-
+- Chapter 5: Pointers and Arrays
+- Chapter 6: Structures
 ## Build
 
 ```bash
